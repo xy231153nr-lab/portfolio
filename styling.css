@@ -1,16 +1,31 @@
+:root
+{
+  --bg:#1F1512;/* page background */
+  --surface:#2E1F1A; /* cards / panels */
+  --surface-2:#422B23; /* hover / raised */
+  --text:#F6EAD8; /* main text: high contrast */
+  --text-muted:#CBB89D; /* secondary text */
+  --primary:#D9532F; /* fox rust */
+  --primary-hover:#EE8546;
+  --accent:#F2B84B; /* eye gold */
+  --border:#573B30;
+  --focus:#F2B84B;
+}
+a
+{
+  color:var(--primary-hover);
+  text-decoration:none;
+}
 body
 {
-  background-color:#51371B;
-  color:#000000;
+  background-color:var(--bg);
+  color:var(--text);
 }
-h1
+h1,h2,h3
 {
-  color:#A52A2A;
-  text-align:center;
+  color:var(--accent);
 }
-table,th,td
+.defocus
 {
-  border:solid;
-  border-color:#000000;
-  border-width:0.2vw;
+  filter:brightness(0.8);
 }
