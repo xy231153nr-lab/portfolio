@@ -32,4 +32,5 @@ h1,h2,h3
 .NavBar
 {
   display:flex;
+  border:1px solid var(--border);
 }
