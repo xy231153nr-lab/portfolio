@@ -29,3 +29,7 @@ h1,h2,h3
 {
   filter:brightness(0.8);
 }
+.NavBar
+{
+  display:flex;
+}
