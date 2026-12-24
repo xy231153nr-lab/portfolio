@@ -25,6 +25,10 @@ h1,h2,h3
 {
   color:var(--accent);
 }
+img
+{
+  color:var(--text-muted);
+}
 .defocus
 {
   filter:brightness(0.8);
@@ -34,3 +38,4 @@ h1,h2,h3
   display:flex;
   border:1px solid var(--border);
 }
+
