@@ -45,5 +45,9 @@ img
   margin:10px;
   flex-direction:row;
 }
-  
+.main
+{
+  border:10px solid #848482;
+  width:inheret;
+  height:inherit;
 }
