@@ -48,6 +48,8 @@ img
 .main
 {
   border:10px solid #848482;
-  width:inheret;
-  height:inherit;
+  background-color:#8C5A32;
+  background-image:
+    radial-gradient(rgba(210,160,100,0.25)1px,transparent 1.5px),radial-gradient(rgba(210,160,100,0.25)1px,transparent 1.5px);
+  background-position:0 0,3px 4px;
 }
