@@ -4,6 +4,17 @@
     "The Idea Board":
     {
       "Presentable":true,
-    }
+      "description":"This webpage that is made to showcase my ideas"
+      "id":1,
+      "img":"Images/IBI.jpeg",
+      "href":"TheIdeaBoard.html"
+    },
+    "First Principle Technologies":
+    {
+      "Presentable":false,
+      "description":"An organisation founded by me to create a public namespace/comunity for developers and all other kinds of people",
+      "id":2,
+      "img":"Images/FPTL.svg",
+      "href":"https://first-principle-technologies.github.io/HomePage/"
   }
 }
