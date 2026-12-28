@@ -5,7 +5,9 @@ async function ParseJson()
 }
 function DrawCards()
 {
-  //TODO: implement this
+  arr[][];
+  char HTMLCont[];
+  document.getElementById(span).innerHTML=HTMLCont;
 }
 function redraw(bool PresentAll;)
 {
